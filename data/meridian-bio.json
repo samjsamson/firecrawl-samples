@@ -1,0 +1,165 @@
+{
+  "slug": "meridian-bio",
+  "company": "Meridian Bio",
+  "title": "Clinical Pipeline Watch",
+  "ogTitle": "Clinical Pipeline Watch | Firecrawl",
+  "description": "Trial registrations, readouts, and regulatory news from the sponsors and sources Meridian Bio follows, scraped into one feed with exact source URLs.",
+  "summary": "Trial registrations, readouts, and regulatory news from four sources Meridian Bio follows, scraped into one normalized feed. Each row has a publish date, source, therapeutic area, phase, one-line summary, and exact source URL, ready to drop into a dashboard or ground an internal research assistant.",
+  "snapshotDate": "2026-12-17",
+  "createdBy": "Demo",
+  "allowedDomains": [
+    "meridianbio.example"
+  ],
+  "filterKey": "source",
+  "kpis": [
+    {
+      "label": "Items",
+      "value": "8"
+    },
+    {
+      "label": "Sources",
+      "value": "4"
+    },
+    {
+      "label": "Snapshot",
+      "value": "17 Dec 2026"
+    }
+  ],
+  "columns": [
+    {
+      "key": "published",
+      "label": "Published",
+      "kind": "date"
+    },
+    {
+      "key": "source",
+      "label": "Source",
+      "kind": "text"
+    },
+    {
+      "key": "area",
+      "label": "Area",
+      "kind": "text"
+    },
+    {
+      "key": "title",
+      "label": "Title",
+      "kind": "text"
+    },
+    {
+      "key": "phase",
+      "label": "Phase",
+      "kind": "mono"
+    },
+    {
+      "key": "summary",
+      "label": "Summary",
+      "kind": "text"
+    },
+    {
+      "key": "source_url",
+      "label": "Source URL",
+      "kind": "url"
+    },
+    {
+      "key": "listing_page",
+      "label": "Listing Page",
+      "kind": "url"
+    },
+    {
+      "key": "fetched_date",
+      "label": "Fetched Date",
+      "kind": "date"
+    }
+  ],
+  "rows": [
+    {
+      "published": "2026-12-16",
+      "source": "Halcyon Therapeutics",
+      "area": "Oncology",
+      "title": "Halcyon doses first patient in Phase 2 study of HT-204 for solid tumors",
+      "phase": "Phase 2",
+      "summary": "First patient dosed in a 120-patient open-label study of an oral KRAS inhibitor.",
+      "source_url": "https://www.halcyon-tx.example/news/ht-204-phase-2-first-patient",
+      "listing_page": "https://www.halcyon-tx.example/news",
+      "fetched_date": "2026-12-17"
+    },
+    {
+      "published": "2026-12-15",
+      "source": "Vantage Biosciences",
+      "area": "Immunology",
+      "title": "Vantage reports positive topline data for VB-11 in moderate atopic dermatitis",
+      "phase": "Phase 2b",
+      "summary": "Primary endpoint met at week 16 with a favorable safety profile.",
+      "source_url": "https://ir.vantagebio.example/press/vb-11-topline",
+      "listing_page": "https://ir.vantagebio.example/press",
+      "fetched_date": "2026-12-17"
+    },
+    {
+      "published": "2026-12-15",
+      "source": "Clearwater Trials Registry",
+      "area": "Neurology",
+      "title": "New registration: biomarker-guided study of CW-88 in early Parkinson's disease",
+      "phase": "Phase 1",
+      "summary": "A 48-participant study testing a once-weekly injectable across four dose cohorts.",
+      "source_url": "https://registry.clearwater.example/trials/CW-2026-0412",
+      "listing_page": "https://registry.clearwater.example/trials",
+      "fetched_date": "2026-12-17"
+    },
+    {
+      "published": "2026-12-14",
+      "source": "BioSignal Weekly",
+      "area": "Cell & gene therapy",
+      "title": "Allogeneic CAR-T developers shift to outpatient dosing models",
+      "phase": "Industry",
+      "summary": "Three sponsors updated protocols to allow outpatient administration after day 7.",
+      "source_url": "https://www.biosignal.example/2026/12/outpatient-car-t",
+      "listing_page": "https://www.biosignal.example/latest",
+      "fetched_date": "2026-12-17"
+    },
+    {
+      "published": "2026-12-12",
+      "source": "Halcyon Therapeutics",
+      "area": "Oncology",
+      "title": "Halcyon presents updated HT-110 durability data at winter oncology meeting",
+      "phase": "Phase 1b",
+      "summary": "Median duration of response extended to 14.2 months in the expansion cohort.",
+      "source_url": "https://www.halcyon-tx.example/news/ht-110-durability",
+      "listing_page": "https://www.halcyon-tx.example/news",
+      "fetched_date": "2026-12-17"
+    },
+    {
+      "published": "2026-12-11",
+      "source": "Vantage Biosciences",
+      "area": "Rare disease",
+      "title": "Vantage receives orphan drug designation for VB-31 in a lysosomal storage disorder",
+      "phase": "Regulatory",
+      "summary": "Designation covers an enzyme replacement candidate entering pivotal planning.",
+      "source_url": "https://ir.vantagebio.example/press/vb-31-orphan-designation",
+      "listing_page": "https://ir.vantagebio.example/press",
+      "fetched_date": "2026-12-17"
+    },
+    {
+      "published": "2026-12-10",
+      "source": "Clearwater Trials Registry",
+      "area": "Cardiometabolic",
+      "title": "Status change: CM-501 obesity study moves from recruiting to active, not recruiting",
+      "phase": "Phase 3",
+      "summary": "Enrollment closed at 2,140 participants across 160 sites.",
+      "source_url": "https://registry.clearwater.example/trials/CW-2025-1187",
+      "listing_page": "https://registry.clearwater.example/trials",
+      "fetched_date": "2026-12-17"
+    },
+    {
+      "published": "2026-12-09",
+      "source": "BioSignal Weekly",
+      "area": "Diagnostics",
+      "title": "Liquid biopsy panels add minimal residual disease tracking for colorectal cancer",
+      "phase": "Industry",
+      "summary": "Two lab networks launched MRD monitoring with turnaround under 10 days.",
+      "source_url": "https://www.biosignal.example/2026/12/mrd-colorectal",
+      "listing_page": "https://www.biosignal.example/latest",
+      "fetched_date": "2026-12-17"
+    }
+  ]
+}

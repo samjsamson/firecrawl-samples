@@ -1,0 +1,173 @@
+{
+  "slug": "northstar-logistics",
+  "company": "Northstar Logistics",
+  "title": "Shipping Software Pricing Tracker",
+  "ogTitle": "Shipping Software Pricing Tracker | Firecrawl",
+  "description": "Public prices and packaging for Northstar Logistics and the shipping platforms buyers compare it with. Each row keeps the plan, price, allowance, seats, and source page.",
+  "summary": "Public prices and packaging for Northstar Logistics and the shipping platforms buyers compare it with. Annual prices lead when a page lists both a yearly and a monthly figure. Use it to see where each plan sits on price, allowance, and seats before the next packaging change.",
+  "snapshotDate": "2026-12-17",
+  "createdBy": "Demo",
+  "allowedDomains": [
+    "northstarlogistics.example"
+  ],
+  "kpis": [
+    {
+      "label": "Competitors tracked",
+      "value": "3"
+    },
+    {
+      "label": "Plans compared",
+      "value": "12"
+    },
+    {
+      "label": "Snapshot",
+      "value": "17 Dec 2026"
+    }
+  ],
+  "rows": [
+    {
+      "company": "Northstar Logistics",
+      "plan": "Starter",
+      "price": "$49",
+      "billing": "per user / month, billed annually",
+      "altPrice": "$59 monthly",
+      "allowance": "500 shipments / month",
+      "seats": "Up to 3",
+      "highlights": "Rate shopping · Label printing · Email support",
+      "sourceUrl": "https://www.northstarlogistics.example/pricing",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "company": "Northstar Logistics",
+      "plan": "Growth",
+      "price": "$129",
+      "billing": "per user / month, billed annually",
+      "altPrice": "$149 monthly",
+      "allowance": "5,000 shipments / month",
+      "seats": "Up to 15",
+      "highlights": "Carrier API connectors · Live tracking page · Returns portal",
+      "sourceUrl": "https://www.northstarlogistics.example/pricing",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "company": "Northstar Logistics",
+      "plan": "Enterprise",
+      "price": "Custom",
+      "billing": "Annual contract",
+      "altPrice": "",
+      "allowance": "Unlimited shipments",
+      "seats": "Unlimited",
+      "highlights": "SSO · Dedicated success manager · 99.9% uptime SLA",
+      "sourceUrl": "https://www.northstarlogistics.example/pricing",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "company": "Harborline Freight",
+      "plan": "Basic",
+      "price": "$39",
+      "billing": "per user / month",
+      "altPrice": "",
+      "allowance": "300 shipments / month",
+      "seats": "1",
+      "highlights": "Multi-carrier labels · Address validation",
+      "sourceUrl": "https://www.harborline.example/pricing",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "company": "Harborline Freight",
+      "plan": "Pro",
+      "price": "$99",
+      "billing": "per user / month",
+      "altPrice": "$89 annual",
+      "allowance": "3,000 shipments / month",
+      "seats": "Up to 10",
+      "highlights": "Automation rules · Branded tracking · Batch shipping",
+      "sourceUrl": "https://www.harborline.example/pricing",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "company": "Harborline Freight",
+      "plan": "Scale",
+      "price": "$249",
+      "billing": "per user / month",
+      "altPrice": "$219 annual",
+      "allowance": "Unlimited shipments",
+      "seats": "Up to 50",
+      "highlights": "Warehouse routing · Priority support · Audit log",
+      "sourceUrl": "https://www.harborline.example/pricing",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "company": "Bluepeak Shipping",
+      "plan": "Free",
+      "price": "$0",
+      "billing": "forever",
+      "altPrice": "",
+      "allowance": "50 shipments / month",
+      "seats": "1",
+      "highlights": "Two carriers · Basic tracking",
+      "sourceUrl": "https://www.bluepeak.example/pricing",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "company": "Bluepeak Shipping",
+      "plan": "Team",
+      "price": "$79",
+      "billing": "per month, flat",
+      "altPrice": "$790 yearly",
+      "allowance": "2,500 shipments / month",
+      "seats": "Up to 5",
+      "highlights": "Rate cards · Customs forms · Slack alerts",
+      "sourceUrl": "https://www.bluepeak.example/pricing",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "company": "Bluepeak Shipping",
+      "plan": "Business",
+      "price": "$199",
+      "billing": "per month, flat",
+      "altPrice": "$1,990 yearly",
+      "allowance": "10,000 shipments / month",
+      "seats": "Up to 25",
+      "highlights": "Freight quotes · Insurance · API access",
+      "sourceUrl": "https://www.bluepeak.example/pricing",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "company": "Ironwood Dispatch",
+      "plan": "Essentials",
+      "price": "$59",
+      "billing": "per user / month",
+      "altPrice": "",
+      "allowance": "1,000 loads / month",
+      "seats": "Up to 5",
+      "highlights": "Load board · Driver app · Proof of delivery",
+      "sourceUrl": "https://www.ironwood.example/pricing",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "company": "Ironwood Dispatch",
+      "plan": "Fleet",
+      "price": "$149",
+      "billing": "per user / month",
+      "altPrice": "$129 annual",
+      "allowance": "Unlimited loads",
+      "seats": "Up to 40",
+      "highlights": "ELD integrations · Fuel tax reports · Dispatch board",
+      "sourceUrl": "https://www.ironwood.example/pricing",
+      "fetchedDate": "2026-12-17"
+    },
+    {
+      "company": "Ironwood Dispatch",
+      "plan": "Enterprise",
+      "price": "Let's talk",
+      "billing": "Annual contract",
+      "altPrice": "",
+      "allowance": "Unlimited loads",
+      "seats": "Unlimited",
+      "highlights": "Custom integrations · On-prem option · Dedicated support",
+      "sourceUrl": "https://www.ironwood.example/pricing",
+      "fetchedDate": "2026-12-17"
+    }
+  ]
+}
